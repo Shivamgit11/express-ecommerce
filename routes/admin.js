@@ -11,6 +11,7 @@ const products = [];
 
 router.get('/add-product', productControllers.getAddProduct);
 
+
 router.post('/add-product', productControllers.postAddProduct);
 
 exports.routes = router;

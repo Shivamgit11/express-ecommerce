@@ -9,6 +9,8 @@ exports.getAddProduct = (req, res, next) => {
   });
 }
 
+
+
 exports.postAddProduct = (req, res, next) => {
   products.push({ title: req.body.title });
   res.redirect('/');
@@ -24,4 +26,19 @@ exports.getProdcuts = (req, res, next) => {
     activeShop: true,
     productCSS: true
   });
+}
+
+exports.getContactUs = (req, res, next) => {
+  res.render('contact-us', {
+    pageTitle: 'ContactUs',
+    path: '/contact-us',
+    formsCSS: true,
+    productCSS: true,
+    activeAddProduct: true
+  });
+}
+
+exports.postContactUs = (req, res, next) => {
+  console.log(req.body)
+//   res.redirect('/');
 }
